@@ -41,6 +41,16 @@
 | [**SIGPAP**](https://github.com/LisandroVenini/SIGPAP) | — | PHP | ⭐ 0 | 2026-11-24 |
 <!--RECENT_REPOS:END-->
 
+## Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LisandroVenini/LisandroVenini/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LisandroVenini/LisandroVenini/output/github-snake.svg" />
+    <img alt="Contribution graph animated as a snake eating the contributions" src="https://raw.githubusercontent.com/LisandroVenini/LisandroVenini/output/github-snake.svg" />
+  </picture>
+</p>
+
 ## GitHub stats
 
 <p align="center">
