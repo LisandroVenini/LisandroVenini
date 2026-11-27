@@ -36,6 +36,9 @@
 
 <!-- Auto-updated daily by .github/workflows/update-readme.yml -->
 <!--RECENT_REPOS:START-->
+| Repository | Description | Language | Stars | Last push |
+| --- | --- | --- | --- | --- |
+| [**SIGPAP**](https://github.com/LisandroVenini/SIGPAP) | — | PHP | ⭐ 0 | 2026-11-24 |
 <!--RECENT_REPOS:END-->
 
 ## GitHub stats
@@ -49,4 +52,4 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=LisandroVenini&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </p>
 
-<p align="center"><sub>Last updated: <!--UPDATED:START-->never<!--UPDATED:END--></sub></p>
+<p align="center"><sub>Last updated: <!--UPDATED:START-->2026-11-27<!--UPDATED:END--></sub></p>
