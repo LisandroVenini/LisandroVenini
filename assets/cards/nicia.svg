@@ -1,40 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 188" width="880" height="188" role="img" aria-label="Nicia Studio. Marca, comunicación y sistemas a medida para que tu negocio se vea tan bien como trabaja.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 170" width="880" height="170" role="img" aria-label="Nicia Studio. Marca, comunicación y sistemas a medida para que tu negocio se vea tan bien como trabaja.">
   <defs>
-    <clipPath id="c0-card"><rect width="880" height="188" rx="12"/></clipPath>
-    <clipPath id="c0-panel"><rect width="250" height="188"/></clipPath>
-    <linearGradient id="c0-sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0f1b2b"/><stop offset="0.65" stop-color="#35546b"/><stop offset="1" stop-color="#e9c9a4"/>
-    </linearGradient>
-    <linearGradient id="c0-rock" gradientUnits="userSpaceOnUse" x1="0" y1="64" x2="0" y2="126">
-      <stop offset="0" stop-color="#d9805a"/><stop offset="0.4" stop-color="#8c7080"/><stop offset="1" stop-color="#3f566a"/>
-    </linearGradient>
-    <linearGradient id="c0-lake" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#d9b494"/><stop offset="1" stop-color="#162f3b"/>
-    </linearGradient>
-    <linearGradient id="c0-fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-    <mask id="c0-mask" maskUnits="userSpaceOnUse" x="0" y="126" width="250" height="62"><rect x="0" y="126" width="250" height="62" fill="url(#c0-fade)"/></mask>
-    <radialGradient id="c0-glow" cx="175" cy="116" r="130" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ffd9a8" stop-opacity="0.85"/><stop offset="1" stop-color="#ffd9a8" stop-opacity="0"/>
+    <clipPath id="c0-card"><rect width="880" height="170" rx="12"/></clipPath>
+    <radialGradient id="c0-glow" cx="616" cy="200" r="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd9a8" stop-opacity="0.2"/><stop offset="1" stop-color="#ffd9a8" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g clip-path="url(#c0-card)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
-    <rect width="880" height="188" fill="#0f1c28"/>
-    <g clip-path="url(#c0-panel)">
-      <rect width="250" height="126" fill="url(#c0-sky)"/>
-      <rect width="250" height="126" fill="url(#c0-glow)"/>
-      <path d="M0 126 L0 120.0 L2 120.0 L4 120.0 L6 120.0 L8 120.0 L10 120.0 L12 117.8 L14 115.0 L16 112.2 L18 109.3 L20 106.5 L22 103.7 L24 100.9 L26 98.1 L28 95.2 L30 92.4 L32 89.6 L34 86.8 L36 83.9 L38 81.1 L40 78.3 L42 75.5 L44 74.6 L46 77.5 L48 80.3 L50 83.1 L52 85.9 L54 88.8 L56 91.6 L58 94.4 L60 97.2 L62 100.0 L64 102.9 L66 105.7 L68 105.6 L70 102.8 L72 100.1 L74 97.4 L76 94.7 L78 92.0 L80 89.3 L82 86.6 L84 83.9 L86 81.2 L88 78.5 L90 77.4 L92 80.1 L94 82.8 L96 85.6 L98 88.3 L100 91.0 L102 93.7 L104 96.4 L106 99.1 L108 101.8 L110 104.5 L112 107.2 L114 109.9 L116 108.8 L118 106.0 L120 103.3 L122 100.5 L124 97.8 L126 95.0 L128 92.3 L130 89.5 L132 86.7 L134 87.9 L136 90.7 L138 93.4 L140 96.2 L142 98.9 L144 101.7 L146 104.5 L148 107.2 L150 105.2 L152 102.1 L154 98.9 L156 95.8 L158 92.7 L160 89.6 L162 86.5 L164 88.3 L166 91.4 L168 94.5 L170 97.7 L172 100.8 L174 103.0 L176 100.9 L178 98.8 L180 96.6 L182 94.5 L184 92.4 L186 90.2 L188 88.1 L190 86.0 L192 83.8 L194 81.7 L196 79.6 L198 77.4 L200 75.3 L202 73.2 L204 71.0 L206 68.9 L208 66.8 L210 65.6 L212 67.7 L214 69.9 L216 72.0 L218 74.1 L220 76.3 L222 78.4 L224 80.5 L226 82.7 L228 84.8 L230 86.9 L232 89.1 L234 91.2 L236 93.3 L238 95.5 L240 97.6 L242 99.8 L244 101.9 L246 104.0 L248 106.2 L250 108.3 L250 126 Z" fill="url(#c0-rock)"/>
-      <path d="M-3.7 126 L4 104.6 L11.7 126 Z M4.5 126 L9 113.6 L13.5 126 Z M9.6 126 L15 110.9 L20.4 126 Z M19.5 126 L23 116.4 L26.5 126 Z M25.4 126 L30 113.2 L34.6 126 Z M28.5 126 L35 108.0 L41.5 126 Z M34.8 126 L40 111.5 L45.2 126 Z M39.2 126 L47 104.3 L54.8 126 Z M44.9 126 L52 106.2 L59.1 126 Z M52.8 126 L59 108.8 L65.2 126 Z M58.6 126 L65 108.3 L71.4 126 Z M65.9 126 L70 114.6 L74.1 126 Z M71.2 126 L79 104.3 L86.8 126 Z M81.6 126 L86 113.7 L90.4 126 Z M90.0 126 L94 114.9 L98.0 126 Z M95.9 126 L100 114.6 L104.1 126 Z M97.2 126 L105 104.4 L112.8 126 Z M105.3 126 L110 113.0 L114.7 126 Z M109.6 126 L117 105.4 L124.4 126 Z M114.9 126 L123 103.6 L131.1 126 Z M126.4 126 L131 113.2 L135.6 126 Z M133.6 126 L141 105.5 L148.4 126 Z M140.4 126 L147 107.8 L153.6 126 Z M147.5 126 L154 107.9 L160.5 126 Z M154.0 126 L161 106.5 L168.0 126 Z M162.8 126 L167 114.3 L171.2 126 Z M168.8 126 L173 114.4 L177.2 126 Z M174.7 126 L181 108.4 L187.3 126 Z M181.9 126 L190 103.6 L198.1 126 Z M191.1 126 L196 112.5 L200.9 126 Z M199.5 126 L203 116.2 L206.5 126 Z M205.2 126 L213 104.5 L220.8 126 Z M216.7 126 L223 108.6 L229.3 126 Z M226.9 126 L232 111.9 L237.1 126 Z M230.1 126 L238 104.0 L245.9 126 Z M240.5 126 L245 113.4 L249.5 126 Z " fill="#12262e"/>
-      <rect y="126" width="250" height="62" fill="url(#c0-lake)"/>
-      <g mask="url(#c0-mask)" opacity="0.5"><g transform="translate(0 252) scale(1 -1)"><path d="M0 126 L0 120.0 L2 120.0 L4 120.0 L6 120.0 L8 120.0 L10 120.0 L12 117.8 L14 115.0 L16 112.2 L18 109.3 L20 106.5 L22 103.7 L24 100.9 L26 98.1 L28 95.2 L30 92.4 L32 89.6 L34 86.8 L36 83.9 L38 81.1 L40 78.3 L42 75.5 L44 74.6 L46 77.5 L48 80.3 L50 83.1 L52 85.9 L54 88.8 L56 91.6 L58 94.4 L60 97.2 L62 100.0 L64 102.9 L66 105.7 L68 105.6 L70 102.8 L72 100.1 L74 97.4 L76 94.7 L78 92.0 L80 89.3 L82 86.6 L84 83.9 L86 81.2 L88 78.5 L90 77.4 L92 80.1 L94 82.8 L96 85.6 L98 88.3 L100 91.0 L102 93.7 L104 96.4 L106 99.1 L108 101.8 L110 104.5 L112 107.2 L114 109.9 L116 108.8 L118 106.0 L120 103.3 L122 100.5 L124 97.8 L126 95.0 L128 92.3 L130 89.5 L132 86.7 L134 87.9 L136 90.7 L138 93.4 L140 96.2 L142 98.9 L144 101.7 L146 104.5 L148 107.2 L150 105.2 L152 102.1 L154 98.9 L156 95.8 L158 92.7 L160 89.6 L162 86.5 L164 88.3 L166 91.4 L168 94.5 L170 97.7 L172 100.8 L174 103.0 L176 100.9 L178 98.8 L180 96.6 L182 94.5 L184 92.4 L186 90.2 L188 88.1 L190 86.0 L192 83.8 L194 81.7 L196 79.6 L198 77.4 L200 75.3 L202 73.2 L204 71.0 L206 68.9 L208 66.8 L210 65.6 L212 67.7 L214 69.9 L216 72.0 L218 74.1 L220 76.3 L222 78.4 L224 80.5 L226 82.7 L228 84.8 L230 86.9 L232 89.1 L234 91.2 L236 93.3 L238 95.5 L240 97.6 L242 99.8 L244 101.9 L246 104.0 L248 106.2 L250 108.3 L250 126 Z" fill="url(#c0-rock)"/></g></g>
-      <rect y="126" width="250" height="1" fill="#ffe9cc" opacity="0.5"/>
-    </g>
-    <rect x="250" width="1" height="188" fill="#ffffff" opacity="0.06"/>
+    <rect width="880" height="170" fill="#0f1c28"/>
+    <rect width="880" height="170" fill="url(#c0-glow)"/>
+    <rect x="32" width="28" height="2" fill="#f0c28a"/>
 
-    <text x="278" y="38" fill="#f0c28a" font-size="10.5" letter-spacing="2">ESTUDIO DE COMUNICACIÓN, DISEÑO Y DESARROLLO</text>
-    <text x="856" y="38" text-anchor="end" fill="#8fa4b5" font-size="11.5">nicia.com.ar</text>
-    <text x="278" y="70" fill="#f6f1e8" font-family="ui-serif, Georgia, 'Times New Roman', serif" font-size="27">Nicia Studio</text>
-    <text x="278" y="96" fill="#c9d1d9" font-size="13.5">Marca, comunicación y sistemas a medida para que tu negocio se vea tan</text>
-    <text x="278" y="115" fill="#c9d1d9" font-size="13.5">bien como trabaja.</text>
-    <rect x="278" y="148" width="55" height="22" rx="11" fill="#1f3b45"/><text x="305.5" y="163" text-anchor="middle" fill="#a9d3db" font-size="11.5">Marca</text><rect x="341" y="148" width="104" height="22" rx="11" fill="#1f3b45"/><text x="393" y="163" text-anchor="middle" fill="#a9d3db" font-size="11.5">Comunicación</text><rect x="453" y="148" width="118" height="22" rx="11" fill="#1f3b45"/><text x="512" y="163" text-anchor="middle" fill="#a9d3db" font-size="11.5">Web y sistemas</text>
+    <text x="32" y="38" fill="#f0c28a" font-size="10.5" letter-spacing="2">ESTUDIO DE COMUNICACIÓN, DISEÑO Y DESARROLLO</text>
+    <text x="848" y="38" text-anchor="end" fill="#8fa4b5" font-size="11.5">nicia.com.ar</text>
+    <text x="32" y="70" fill="#f6f1e8" font-family="ui-serif, Georgia, 'Times New Roman', serif" font-size="27">Nicia Studio</text>
+    <text x="32" y="94" fill="#c9d1d9" font-size="13.5">Marca, comunicación y sistemas a medida para que tu negocio se vea tan bien como trabaja.</text>
+    <rect x="32" y="128" width="55" height="22" rx="11" fill="#1f3b45"/><text x="59.5" y="143" text-anchor="middle" fill="#a9d3db" font-size="11.5">Marca</text><rect x="95" y="128" width="104" height="22" rx="11" fill="#1f3b45"/><text x="147" y="143" text-anchor="middle" fill="#a9d3db" font-size="11.5">Comunicación</text><rect x="207" y="128" width="118" height="22" rx="11" fill="#1f3b45"/><text x="266" y="143" text-anchor="middle" fill="#a9d3db" font-size="11.5">Web y sistemas</text>
   </g>
 </svg>

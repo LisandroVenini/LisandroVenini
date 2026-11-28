@@ -1,41 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 188" width="880" height="188" role="img" aria-label="SIGPAP. DSS para una fábrica de muebles: producción, inventario, compras, auditoría y reportes, con machine learning en Python para anticipar desvíos en el cronograma y simular pedidos urgentes.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 170" width="880" height="170" role="img" aria-label="SIGPAP. DSS para una fábrica de muebles: producción, inventario, compras, auditoría y reportes, con machine learning en Python para anticipar desvíos en el cronograma y simular pedidos urgentes.">
   <defs>
-    <clipPath id="c1-card"><rect width="880" height="188" rx="12"/></clipPath>
-    <clipPath id="c1-panel"><rect width="250" height="188"/></clipPath>
-    <linearGradient id="c1-sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0f1b2b"/><stop offset="0.65" stop-color="#35546b"/><stop offset="1" stop-color="#e9c9a4"/>
-    </linearGradient>
-    <linearGradient id="c1-rock" gradientUnits="userSpaceOnUse" x1="0" y1="64" x2="0" y2="126">
-      <stop offset="0" stop-color="#d9805a"/><stop offset="0.4" stop-color="#8c7080"/><stop offset="1" stop-color="#3f566a"/>
-    </linearGradient>
-    <linearGradient id="c1-lake" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#d9b494"/><stop offset="1" stop-color="#162f3b"/>
-    </linearGradient>
-    <linearGradient id="c1-fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-    <mask id="c1-mask" maskUnits="userSpaceOnUse" x="0" y="126" width="250" height="62"><rect x="0" y="126" width="250" height="62" fill="url(#c1-fade)"/></mask>
-    <radialGradient id="c1-glow" cx="75" cy="116" r="130" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ffd9a8" stop-opacity="0.85"/><stop offset="1" stop-color="#ffd9a8" stop-opacity="0"/>
+    <clipPath id="c1-card"><rect width="880" height="170" rx="12"/></clipPath>
+    <radialGradient id="c1-glow" cx="264" cy="200" r="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd9a8" stop-opacity="0.2"/><stop offset="1" stop-color="#ffd9a8" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g clip-path="url(#c1-card)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
-    <rect width="880" height="188" fill="#0f1c28"/>
-    <g clip-path="url(#c1-panel)">
-      <rect width="250" height="126" fill="url(#c1-sky)"/>
-      <rect width="250" height="126" fill="url(#c1-glow)"/>
-      <path d="M0 126 L0 119.8 L2 117.8 L4 115.8 L6 113.7 L8 111.7 L10 109.7 L12 107.7 L14 105.7 L16 103.7 L18 101.6 L20 99.6 L22 97.6 L24 95.6 L26 93.6 L28 91.5 L30 89.5 L32 87.5 L34 85.5 L36 83.5 L38 81.4 L40 79.4 L42 77.4 L44 75.4 L46 73.4 L48 71.4 L50 69.3 L52 68.7 L54 70.7 L56 72.8 L58 74.8 L60 76.8 L62 78.8 L64 80.8 L66 79.7 L68 77.5 L70 75.2 L72 72.9 L74 70.6 L76 68.3 L78 66.0 L80 66.2 L82 68.5 L84 70.8 L86 73.1 L88 75.4 L90 77.6 L92 79.9 L94 82.2 L96 84.5 L98 86.8 L100 89.1 L102 91.3 L104 93.5 L106 91.2 L108 88.9 L110 86.6 L112 84.3 L114 82.0 L116 79.7 L118 77.4 L120 75.1 L122 72.7 L124 70.4 L126 68.1 L128 65.8 L130 67.2 L132 69.5 L134 71.8 L136 74.1 L138 76.5 L140 78.8 L142 81.1 L144 83.4 L146 85.7 L148 88.0 L150 90.3 L152 92.6 L154 94.9 L156 97.2 L158 96.3 L160 93.9 L162 96.1 L164 98.5 L166 100.9 L168 103.2 L170 105.6 L172 108.0 L174 110.3 L176 112.7 L178 112.7 L180 110.3 L182 107.8 L184 105.4 L186 102.9 L188 100.4 L190 98.0 L192 95.5 L194 93.1 L196 90.6 L198 88.1 L200 85.7 L202 83.2 L204 80.8 L206 78.3 L208 75.8 L210 73.4 L212 74.6 L214 77.1 L216 79.5 L218 82.0 L220 84.5 L222 86.9 L224 89.4 L226 91.8 L228 94.3 L230 96.8 L232 99.2 L234 101.7 L236 104.1 L238 106.6 L240 109.1 L242 111.5 L244 114.0 L246 116.4 L248 118.9 L250 120.0 L250 126 Z" fill="url(#c1-rock)"/>
-      <path d="M-0.5 126 L4 113.5 L8.5 126 Z M3.4 126 L10 107.7 L16.6 126 Z M11.8 126 L19 106.1 L26.2 126 Z M17.5 126 L25 105.1 L32.5 126 Z M22.0 126 L30 103.7 L38.0 126 Z M29.7 126 L35 111.3 L40.3 126 Z M37.6 126 L43 110.9 L48.4 126 Z M45.1 126 L49 115.1 L52.9 126 Z M51.9 126 L58 108.9 L64.1 126 Z M60.1 126 L65 112.4 L69.9 126 Z M66.7 126 L74 105.7 L81.3 126 Z M76.1 126 L82 109.6 L87.9 126 Z M82.2 126 L90 104.4 L97.8 126 Z M92.4 126 L96 116.1 L99.6 126 Z M96.7 126 L101 114.2 L105.3 126 Z M99.5 126 L106 108.0 L112.5 126 Z M106.4 126 L111 113.1 L115.6 126 Z M110.9 126 L118 106.2 L125.1 126 Z M121.3 126 L128 107.4 L134.7 126 Z M129.0 126 L133 114.9 L137.0 126 Z M134.7 126 L142 105.6 L149.3 126 Z M145.0 126 L149 115.0 L153.0 126 Z M148.1 126 L154 109.6 L159.9 126 Z M155.6 126 L163 105.5 L170.4 126 Z M168.1 126 L172 115.2 L175.9 126 Z M176.6 126 L180 116.6 L183.4 126 Z M177.3 126 L185 104.6 L192.7 126 Z M186.6 126 L191 113.8 L195.4 126 Z M190.5 126 L196 110.7 L201.5 126 Z M201.5 126 L205 116.4 L208.5 126 Z M207.0 126 L215 103.7 L223.0 126 Z M220.5 126 L224 116.3 L227.5 126 Z M226.8 126 L232 111.5 L237.2 126 Z M231.7 126 L237 111.2 L242.3 126 Z M239.2 126 L246 107.1 L252.8 126 Z " fill="#12262e"/>
-      <rect y="126" width="250" height="62" fill="url(#c1-lake)"/>
-      <g mask="url(#c1-mask)" opacity="0.5"><g transform="translate(0 252) scale(1 -1)"><path d="M0 126 L0 119.8 L2 117.8 L4 115.8 L6 113.7 L8 111.7 L10 109.7 L12 107.7 L14 105.7 L16 103.7 L18 101.6 L20 99.6 L22 97.6 L24 95.6 L26 93.6 L28 91.5 L30 89.5 L32 87.5 L34 85.5 L36 83.5 L38 81.4 L40 79.4 L42 77.4 L44 75.4 L46 73.4 L48 71.4 L50 69.3 L52 68.7 L54 70.7 L56 72.8 L58 74.8 L60 76.8 L62 78.8 L64 80.8 L66 79.7 L68 77.5 L70 75.2 L72 72.9 L74 70.6 L76 68.3 L78 66.0 L80 66.2 L82 68.5 L84 70.8 L86 73.1 L88 75.4 L90 77.6 L92 79.9 L94 82.2 L96 84.5 L98 86.8 L100 89.1 L102 91.3 L104 93.5 L106 91.2 L108 88.9 L110 86.6 L112 84.3 L114 82.0 L116 79.7 L118 77.4 L120 75.1 L122 72.7 L124 70.4 L126 68.1 L128 65.8 L130 67.2 L132 69.5 L134 71.8 L136 74.1 L138 76.5 L140 78.8 L142 81.1 L144 83.4 L146 85.7 L148 88.0 L150 90.3 L152 92.6 L154 94.9 L156 97.2 L158 96.3 L160 93.9 L162 96.1 L164 98.5 L166 100.9 L168 103.2 L170 105.6 L172 108.0 L174 110.3 L176 112.7 L178 112.7 L180 110.3 L182 107.8 L184 105.4 L186 102.9 L188 100.4 L190 98.0 L192 95.5 L194 93.1 L196 90.6 L198 88.1 L200 85.7 L202 83.2 L204 80.8 L206 78.3 L208 75.8 L210 73.4 L212 74.6 L214 77.1 L216 79.5 L218 82.0 L220 84.5 L222 86.9 L224 89.4 L226 91.8 L228 94.3 L230 96.8 L232 99.2 L234 101.7 L236 104.1 L238 106.6 L240 109.1 L242 111.5 L244 114.0 L246 116.4 L248 118.9 L250 120.0 L250 126 Z" fill="url(#c1-rock)"/></g></g>
-      <rect y="126" width="250" height="1" fill="#ffe9cc" opacity="0.5"/>
-    </g>
-    <rect x="250" width="1" height="188" fill="#ffffff" opacity="0.06"/>
+    <rect width="880" height="170" fill="#0f1c28"/>
+    <rect width="880" height="170" fill="url(#c1-glow)"/>
+    <rect x="32" width="28" height="2" fill="#f0c28a"/>
 
-    <text x="278" y="38" fill="#f0c28a" font-size="10.5" letter-spacing="2">PROYECTO FINAL · SISTEMA DE APOYO A LA DECISIÓN</text>
-    <text x="856" y="38" text-anchor="end" fill="#8fa4b5" font-size="11.5">Último push · 24 nov 2026</text>
-    <text x="278" y="70" fill="#f6f1e8" font-family="ui-serif, Georgia, 'Times New Roman', serif" font-size="27">SIGPAP</text>
-    <text x="278" y="96" fill="#c9d1d9" font-size="13.5">DSS para una fábrica de muebles: producción, inventario, compras,</text>
-    <text x="278" y="115" fill="#c9d1d9" font-size="13.5">auditoría y reportes, con machine learning en Python para anticipar</text>
-    <text x="278" y="134" fill="#c9d1d9" font-size="13.5">desvíos en el cronograma y simular pedidos urgentes.</text>
-    <rect x="278" y="148" width="69" height="22" rx="11" fill="#1f3b45"/><text x="312.5" y="163" text-anchor="middle" fill="#a9d3db" font-size="11.5">Laravel</text><rect x="355" y="148" width="55" height="22" rx="11" fill="#1f3b45"/><text x="382.5" y="163" text-anchor="middle" fill="#a9d3db" font-size="11.5">Vue 3</text><rect x="418" y="148" width="69" height="22" rx="11" fill="#1f3b45"/><text x="452.5" y="163" text-anchor="middle" fill="#a9d3db" font-size="11.5">Inertia</text><rect x="495" y="148" width="90" height="22" rx="11" fill="#1f3b45"/><text x="540" y="163" text-anchor="middle" fill="#a9d3db" font-size="11.5">PostgreSQL</text><rect x="593" y="148" width="62" height="22" rx="11" fill="#1f3b45"/><text x="624" y="163" text-anchor="middle" fill="#a9d3db" font-size="11.5">Python</text>
+    <text x="32" y="38" fill="#f0c28a" font-size="10.5" letter-spacing="2">PROYECTO FINAL · SISTEMA DE APOYO A LA DECISIÓN</text>
+    <text x="848" y="38" text-anchor="end" fill="#8fa4b5" font-size="11.5">Último push · 24 nov 2026</text>
+    <text x="32" y="70" fill="#f6f1e8" font-family="ui-serif, Georgia, 'Times New Roman', serif" font-size="27">SIGPAP</text>
+    <text x="32" y="94" fill="#c9d1d9" font-size="13.5">DSS para una fábrica de muebles: producción, inventario, compras, auditoría y reportes, con machine learning</text>
+    <text x="32" y="113" fill="#c9d1d9" font-size="13.5">en Python para anticipar desvíos en el cronograma y simular pedidos urgentes.</text>
+    <rect x="32" y="128" width="69" height="22" rx="11" fill="#1f3b45"/><text x="66.5" y="143" text-anchor="middle" fill="#a9d3db" font-size="11.5">Laravel</text><rect x="109" y="128" width="55" height="22" rx="11" fill="#1f3b45"/><text x="136.5" y="143" text-anchor="middle" fill="#a9d3db" font-size="11.5">Vue 3</text><rect x="172" y="128" width="69" height="22" rx="11" fill="#1f3b45"/><text x="206.5" y="143" text-anchor="middle" fill="#a9d3db" font-size="11.5">Inertia</text><rect x="249" y="128" width="90" height="22" rx="11" fill="#1f3b45"/><text x="294" y="143" text-anchor="middle" fill="#a9d3db" font-size="11.5">PostgreSQL</text><rect x="347" y="128" width="62" height="22" rx="11" fill="#1f3b45"/><text x="378" y="143" text-anchor="middle" fill="#a9d3db" font-size="11.5">Python</text>
   </g>
 </svg>
