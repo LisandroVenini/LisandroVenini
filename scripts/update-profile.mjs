@@ -70,7 +70,7 @@ const projects = [
 
 // ---- Drawing ---------------------------------------------------------------------------------
 const W = 880;
-const H = 170;
+const H = 196;
 const PAD = 32;
 
 const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -90,12 +90,12 @@ function wrap(text, max) {
 
 // A card is flat on purpose: only a warm glow rising from the bottom, at a different spot per project.
 function card(p, index) {
-  const lines = wrap(p.description, 110);
+  const lines = wrap(p.description, 108);
   let chipX = PAD;
   const chips = p.chips
     .map((c) => {
-      const w = c.length * 7 + 20;
-      const out = `<rect x="${chipX}" y="${H - 42}" width="${w}" height="22" rx="11" fill="#1f3b45"/><text x="${chipX + w / 2}" y="${H - 27}" text-anchor="middle" fill="#a9d3db" font-size="11.5">${esc(c)}</text>`;
+      const w = c.length * 8 + 26;
+      const out = `<rect x="${chipX}" y="${H - 52}" width="${w}" height="30" rx="15" fill="#1f3b45"/><text x="${chipX + w / 2}" y="${H - 32}" text-anchor="middle" fill="#a9d3db" font-size="13.5">${esc(c)}</text>`;
       chipX += w + 8;
       return out;
     })
@@ -113,10 +113,10 @@ function card(p, index) {
     <rect width="${W}" height="${H}" fill="url(#${id}-glow)"/>
     <rect x="${PAD}" width="28" height="2" fill="#f0c28a"/>
 
-    <text x="${PAD}" y="38" fill="#f0c28a" font-size="10.5" letter-spacing="2">${esc(p.kicker)}</text>
-    <text x="${W - PAD}" y="38" text-anchor="end" fill="#8fa4b5" font-size="11.5">${esc(p.note)}</text>
-    <text x="${PAD}" y="70" fill="#f6f1e8" font-family="ui-serif, Georgia, 'Times New Roman', serif" font-size="27">${esc(p.title)}</text>
-    ${lines.map((l, i) => `<text x="${PAD}" y="${94 + i * 19}" fill="#c9d1d9" font-size="13.5">${esc(l)}</text>`).join("\n    ")}
+    <text x="${PAD}" y="40" fill="#f0c28a" font-size="12" letter-spacing="2">${esc(p.kicker)}</text>
+    <text x="${W - PAD}" y="40" text-anchor="end" fill="#8fa4b5" font-size="13">${esc(p.note)}</text>
+    <text x="${PAD}" y="76" fill="#f6f1e8" font-family="ui-serif, Georgia, 'Times New Roman', serif" font-size="31">${esc(p.title)}</text>
+    ${lines.map((l, i) => `<text x="${PAD}" y="${106 + i * 23}" fill="#c9d1d9" font-size="16">${esc(l)}</text>`).join("\n    ")}
     ${chips}
   </g>
 </svg>

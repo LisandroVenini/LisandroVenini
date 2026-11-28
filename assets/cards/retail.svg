@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 170" width="880" height="170" role="img" aria-label="Sistema para retail. Para un local de indumentaria: ventas y gestión de la tienda, con facturación electrónica (ARCA) preparada.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 196" width="880" height="196" role="img" aria-label="Sistema para retail. Para un local de indumentaria: ventas y gestión de la tienda, con facturación electrónica (ARCA) preparada.">
   <defs>
-    <clipPath id="c2-card"><rect width="880" height="170" rx="12"/></clipPath>
-    <radialGradient id="c2-glow" cx="484" cy="200" r="340" gradientUnits="userSpaceOnUse">
+    <clipPath id="c2-card"><rect width="880" height="196" rx="12"/></clipPath>
+    <radialGradient id="c2-glow" cx="484" cy="226" r="340" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#ffd9a8" stop-opacity="0.2"/><stop offset="1" stop-color="#ffd9a8" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g clip-path="url(#c2-card)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
-    <rect width="880" height="170" fill="#0f1c28"/>
-    <rect width="880" height="170" fill="url(#c2-glow)"/>
+    <rect width="880" height="196" fill="#0f1c28"/>
+    <rect width="880" height="196" fill="url(#c2-glow)"/>
     <rect x="32" width="28" height="2" fill="#f0c28a"/>
 
-    <text x="32" y="38" fill="#f0c28a" font-size="10.5" letter-spacing="2">GESTIÓN DE VENTAS Y TIENDA · A MEDIDA</text>
-    <text x="848" y="38" text-anchor="end" fill="#8fa4b5" font-size="11.5">Repositorio privado</text>
-    <text x="32" y="70" fill="#f6f1e8" font-family="ui-serif, Georgia, 'Times New Roman', serif" font-size="27">Sistema para retail</text>
-    <text x="32" y="94" fill="#c9d1d9" font-size="13.5">Para un local de indumentaria: ventas y gestión de la tienda, con facturación electrónica (ARCA) preparada.</text>
-    <rect x="32" y="128" width="69" height="22" rx="11" fill="#1f3b45"/><text x="66.5" y="143" text-anchor="middle" fill="#a9d3db" font-size="11.5">Laravel</text><rect x="109" y="128" width="41" height="22" rx="11" fill="#1f3b45"/><text x="129.5" y="143" text-anchor="middle" fill="#a9d3db" font-size="11.5">Vue</text><rect x="158" y="128" width="90" height="22" rx="11" fill="#1f3b45"/><text x="203" y="143" text-anchor="middle" fill="#a9d3db" font-size="11.5">PostgreSQL</text><rect x="256" y="128" width="55" height="22" rx="11" fill="#1f3b45"/><text x="283.5" y="143" text-anchor="middle" fill="#a9d3db" font-size="11.5">Redis</text><rect x="319" y="128" width="62" height="22" rx="11" fill="#1f3b45"/><text x="350" y="143" text-anchor="middle" fill="#a9d3db" font-size="11.5">Docker</text>
+    <text x="32" y="40" fill="#f0c28a" font-size="12" letter-spacing="2">GESTIÓN DE VENTAS Y TIENDA · A MEDIDA</text>
+    <text x="848" y="40" text-anchor="end" fill="#8fa4b5" font-size="13">Repositorio privado</text>
+    <text x="32" y="76" fill="#f6f1e8" font-family="ui-serif, Georgia, 'Times New Roman', serif" font-size="31">Sistema para retail</text>
+    <text x="32" y="106" fill="#c9d1d9" font-size="16">Para un local de indumentaria: ventas y gestión de la tienda, con facturación electrónica (ARCA) preparada.</text>
+    <rect x="32" y="144" width="82" height="30" rx="15" fill="#1f3b45"/><text x="73" y="164" text-anchor="middle" fill="#a9d3db" font-size="13.5">Laravel</text><rect x="122" y="144" width="50" height="30" rx="15" fill="#1f3b45"/><text x="147" y="164" text-anchor="middle" fill="#a9d3db" font-size="13.5">Vue</text><rect x="180" y="144" width="106" height="30" rx="15" fill="#1f3b45"/><text x="233" y="164" text-anchor="middle" fill="#a9d3db" font-size="13.5">PostgreSQL</text><rect x="294" y="144" width="66" height="30" rx="15" fill="#1f3b45"/><text x="327" y="164" text-anchor="middle" fill="#a9d3db" font-size="13.5">Redis</text><rect x="368" y="144" width="74" height="30" rx="15" fill="#1f3b45"/><text x="405" y="164" text-anchor="middle" fill="#a9d3db" font-size="13.5">Docker</text>
   </g>
 </svg>

@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 170" width="880" height="170" role="img" aria-label="Nicia Studio. Marca, comunicación y sistemas a medida para que tu negocio se vea tan bien como trabaja.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 196" width="880" height="196" role="img" aria-label="Nicia Studio. Marca, comunicación y sistemas a medida para que tu negocio se vea tan bien como trabaja.">
   <defs>
-    <clipPath id="c0-card"><rect width="880" height="170" rx="12"/></clipPath>
-    <radialGradient id="c0-glow" cx="616" cy="200" r="340" gradientUnits="userSpaceOnUse">
+    <clipPath id="c0-card"><rect width="880" height="196" rx="12"/></clipPath>
+    <radialGradient id="c0-glow" cx="616" cy="226" r="340" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#ffd9a8" stop-opacity="0.2"/><stop offset="1" stop-color="#ffd9a8" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g clip-path="url(#c0-card)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
-    <rect width="880" height="170" fill="#0f1c28"/>
-    <rect width="880" height="170" fill="url(#c0-glow)"/>
+    <rect width="880" height="196" fill="#0f1c28"/>
+    <rect width="880" height="196" fill="url(#c0-glow)"/>
     <rect x="32" width="28" height="2" fill="#f0c28a"/>
 
-    <text x="32" y="38" fill="#f0c28a" font-size="10.5" letter-spacing="2">ESTUDIO DE COMUNICACIÓN, DISEÑO Y DESARROLLO</text>
-    <text x="848" y="38" text-anchor="end" fill="#8fa4b5" font-size="11.5">nicia.com.ar</text>
-    <text x="32" y="70" fill="#f6f1e8" font-family="ui-serif, Georgia, 'Times New Roman', serif" font-size="27">Nicia Studio</text>
-    <text x="32" y="94" fill="#c9d1d9" font-size="13.5">Marca, comunicación y sistemas a medida para que tu negocio se vea tan bien como trabaja.</text>
-    <rect x="32" y="128" width="55" height="22" rx="11" fill="#1f3b45"/><text x="59.5" y="143" text-anchor="middle" fill="#a9d3db" font-size="11.5">Marca</text><rect x="95" y="128" width="104" height="22" rx="11" fill="#1f3b45"/><text x="147" y="143" text-anchor="middle" fill="#a9d3db" font-size="11.5">Comunicación</text><rect x="207" y="128" width="118" height="22" rx="11" fill="#1f3b45"/><text x="266" y="143" text-anchor="middle" fill="#a9d3db" font-size="11.5">Web y sistemas</text>
+    <text x="32" y="40" fill="#f0c28a" font-size="12" letter-spacing="2">ESTUDIO DE COMUNICACIÓN, DISEÑO Y DESARROLLO</text>
+    <text x="848" y="40" text-anchor="end" fill="#8fa4b5" font-size="13">nicia.com.ar</text>
+    <text x="32" y="76" fill="#f6f1e8" font-family="ui-serif, Georgia, 'Times New Roman', serif" font-size="31">Nicia Studio</text>
+    <text x="32" y="106" fill="#c9d1d9" font-size="16">Marca, comunicación y sistemas a medida para que tu negocio se vea tan bien como trabaja.</text>
+    <rect x="32" y="144" width="66" height="30" rx="15" fill="#1f3b45"/><text x="65" y="164" text-anchor="middle" fill="#a9d3db" font-size="13.5">Marca</text><rect x="106" y="144" width="122" height="30" rx="15" fill="#1f3b45"/><text x="167" y="164" text-anchor="middle" fill="#a9d3db" font-size="13.5">Comunicación</text><rect x="236" y="144" width="138" height="30" rx="15" fill="#1f3b45"/><text x="305" y="164" text-anchor="middle" fill="#a9d3db" font-size="13.5">Web y sistemas</text>
   </g>
 </svg>
