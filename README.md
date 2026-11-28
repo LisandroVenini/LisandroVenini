@@ -48,10 +48,10 @@ Ahora me dedico de lleno a aprender **machine learning**, para construir solucio
 ## Mi cordillera
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/LisandroVenini/LisandroVenini/output/cordillera.svg" alt="Contribuciones del último año dibujadas como una cordillera: un pico por semana." width="100%" />
+  <img src="https://raw.githubusercontent.com/LisandroVenini/LisandroVenini/output/cordillera.svg" alt="Contribuciones del último año dibujadas como una cordillera de un pico por semana, con el total, la semana más alta, las semanas activas y la racha más larga." width="100%" />
 </p>
 
-<p align="center"><sub>Cada pico es una semana del último año: cuanto más alto, más contribuciones. Se dibuja sola.</sub></p>
+<p align="center"><sub>Cada pico es una semana del último año: cuanto más alto, más contribuciones, y las más intensas se encienden en dorado. Se dibuja sola.</sub></p>
 
 <details>
 <summary><b>Read this in English</b></summary>
