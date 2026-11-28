@@ -47,6 +47,9 @@ Ahora me dedico de lleno a aprender **machine learning**, para construir solucio
 
 <!-- Se actualiza solo con .github/workflows/update-readme.yml -->
 <!--RECENT_REPOS:START-->
+| Repositorio | Descripción | Lenguaje | Estrellas | Último push |
+| --- | --- | --- | --- | --- |
+| [**SIGPAP**](https://github.com/LisandroVenini/SIGPAP) | Sin descripción | PHP | ⭐ 0 | 2026-11-24 |
 <!--RECENT_REPOS:END-->
 
 <details>
@@ -72,4 +75,4 @@ I'm now fully focused on learning **machine learning**, to build solutions that 
 
 </details>
 
-<p align="center"><sub>Última actualización: <!--UPDATED:START-->nunca<!--UPDATED:END--></sub></p>
+<p align="center"><sub>Última actualización: <!--UPDATED:START-->2026-11-28<!--UPDATED:END--></sub></p>
