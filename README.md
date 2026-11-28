@@ -41,8 +41,8 @@ Ahora me dedico de lleno a aprender **machine learning**, para construir solucio
 
 ## Con qué trabajo
 
-<p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,vue,js,ts,react,nodejs,tailwind,postgres,redis,docker,git,linux,neovim&perline=14" alt="Tecnologías: PHP y Laravel, Vue, JavaScript, TypeScript, React, Node.js, Tailwind, PostgreSQL, Redis, Docker, Git, Linux, Neovim" />
+<p align="center">
+  <img src="assets/stack.svg" alt="Lo que mejor conozco: PHP y Laravel. Frontend: Vue, JavaScript, TypeScript, React, Tailwind. Backend y datos: Node.js, PostgreSQL, Redis. Herramientas: Docker, Git, Linux, Neovim." width="100%" />
 </p>
 
 ## Mi cordillera
