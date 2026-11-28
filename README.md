@@ -17,6 +17,8 @@ Me gusta pasar tiempo con la gente que quiero, reírme con mis amigos y disfruta
 
 No me gusta aparentar lo que no soy ni cambiar mi forma de ser para encajar: prefiero ser el mismo en todos lados, y creo que eso también se nota en cómo trabajo. Me mueve el deporte, vivo en Posadas, Misiones, y siempre hay un mate de por medio.
 
+El sur argentino me transmite paz y tranquilidad: con solo ver sus paisajes me dan ganas de sentarme con un mate a mirarlos por horas. Por eso este perfil tiene la forma de un amanecer en El Chaltén.
+
 ## Lo que hago
 
 Desarrollo sistemas de punta a punta. Fundé [**Nicia Studio**](https://nicia.com.ar/) junto a otra persona: un estudio de comunicación, diseño y desarrollo, con una idea simple, que tu negocio se vea tan bien como trabaja.
@@ -60,6 +62,8 @@ Ahora me dedico de lleno a aprender **machine learning**, para construir solucio
 ### Who I am
 
 I like spending time with the people I love, laughing with my friends and enjoying the small things in everyday life. I don't like pretending to be something I'm not, or changing who I am to fit in; I'd rather be the same everywhere, and I think that shows in how I work. Sports move me, I live in Posadas, Misiones (Argentina), and there's always a mate nearby.
+
+The Argentine south brings me peace and calm: just seeing its landscapes makes me want to sit with a mate and watch them for hours. That's why this profile looks like a sunrise over El Chaltén.
 
 ### What I do
 
