@@ -1,11 +1,12 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Lisandro+Venini+%F0%9F%91%8B;Full+Stack+Developer;Machine+Learning+for+Decision+Support" alt="Typing animation" />
+<img src="assets/banner.svg" alt="Lisandro Venini. Full-stack developer. Machine learning for decision support." width="100%" />
 
 <p>
-  <a href="https://github.com/LisandroVenini"><img src="https://komarev.com/ghpvc/?username=LisandroVenini&label=Profile+views&color=58a6ff&style=flat-square" alt="Profile views" /></a>
-  <a href="https://www.linkedin.com/in/lisandro-venini/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:veninilisandro01@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/lisandro-venini/"><img src="https://img.shields.io/badge/LinkedIn-1F3B45?style=flat-square&logo=linkedin&logoColor=A9D3DB" alt="LinkedIn" /></a>
+  <a href="mailto:veninilisandro01@gmail.com"><img src="https://img.shields.io/badge/Email-1F3B45?style=flat-square&logo=gmail&logoColor=A9D3DB" alt="Email" /></a>
+  <a href="https://nicia.com.ar/"><img src="https://img.shields.io/badge/Nicia_Studio-F0C28A?style=flat-square" alt="Nicia Studio" /></a>
+  <a href="https://github.com/LisandroVenini"><img src="https://komarev.com/ghpvc/?username=LisandroVenini&label=Profile+views&color=2F6270&style=flat-square" alt="Profile views" /></a>
 </p>
 
 </div>
@@ -54,12 +55,12 @@
 ## GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=LisandroVenini&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LisandroVenini&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=LisandroVenini&show_icons=true&count_private=true&bg_color=0d1117&title_color=f0c28a&text_color=c9d1d9&icon_color=8fc1c9&ring_color=f0c28a&border_color=21262d" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LisandroVenini&layout=compact&bg_color=0d1117&title_color=f0c28a&text_color=c9d1d9&icon_color=8fc1c9&ring_color=f0c28a&border_color=21262d" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=LisandroVenini&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=LisandroVenini&background=0D1117&border=21262D&stroke=21262D&ring=F0C28A&fire=F0C28A&currStreakNum=EEF4F6&sideNums=EEF4F6&currStreakLabel=F0C28A&sideLabels=8FC1C9&dates=8B949E" alt="Contribution streak" />
 </p>
 
 <p align="center"><sub>Last updated: <!--UPDATED:START-->2026-11-28<!--UPDATED:END--></sub></p>
