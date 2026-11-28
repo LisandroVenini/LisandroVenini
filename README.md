@@ -27,9 +27,17 @@ Ahora me dedico de lleno a aprender **machine learning**, para construir solucio
 
 ## En qué ando
 
-- **[Nicia Studio](https://nicia.com.ar/)**: marca, comunicación y sistemas a medida para negocios.
-- **[SIGPAP](https://github.com/LisandroVenini/SIGPAP)**: un sistema de apoyo a la decisión (DSS) para una fábrica de muebles. Integra producción, inventario, compras, auditoría y reportes, con un componente de machine learning en Python para anticipar desvíos en el cronograma y simular pedidos urgentes. _Laravel · Vue 3 · Inertia · PostgreSQL · Python_
-- **Sistema para retail**: gestión de ventas y tienda para un local de indumentaria, con facturación electrónica (ARCA) preparada. _Laravel · Vue · PostgreSQL · Redis · Docker_ · Repositorio privado.
+<p align="center">
+  <a href="https://nicia.com.ar/"><img src="assets/cards/nicia.svg" alt="Nicia Studio: estudio de comunicación, diseño y desarrollo. Marca, comunicación y sistemas a medida para que tu negocio se vea tan bien como trabaja." width="100%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/LisandroVenini/SIGPAP"><img src="assets/cards/sigpap.svg" alt="SIGPAP: proyecto final, sistema de apoyo a la decisión para una fábrica de muebles, con machine learning en Python. Laravel, Vue 3, Inertia, PostgreSQL." width="100%" /></a>
+</p>
+
+<p align="center">
+  <img src="assets/cards/retail.svg" alt="Sistema para retail: gestión de ventas y tienda para un local de indumentaria, con facturación electrónica ARCA preparada. Repositorio privado." width="100%" />
+</p>
 
 ## Con qué trabajo
 
@@ -44,15 +52,6 @@ Ahora me dedico de lleno a aprender **machine learning**, para construir solucio
 </p>
 
 <p align="center"><sub>Cada pico es una semana del último año: cuanto más alto, más contribuciones. Se dibuja sola.</sub></p>
-
-## Lo último en lo que anduve
-
-<!-- Se actualiza solo con .github/workflows/update-readme.yml -->
-<!--RECENT_REPOS:START-->
-| Repositorio | Descripción | Lenguaje | Estrellas | Último push |
-| --- | --- | --- | --- | --- |
-| [**SIGPAP**](https://github.com/LisandroVenini/SIGPAP) | Sin descripción | PHP | ⭐ 0 | 2026-11-24 |
-<!--RECENT_REPOS:END-->
 
 <details>
 <summary><b>Read this in English</b></summary>

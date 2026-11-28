@@ -1,4 +1,4 @@
-name: Update profile README
+name: Update profile
 
 on:
   schedule:
@@ -7,7 +7,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "scripts/update-readme.mjs"
+      - "scripts/update-profile.mjs"
 
 permissions:
   contents: write
@@ -26,20 +26,20 @@ jobs:
         with:
           node-version: 20
 
-      - name: Update dynamic sections
+      - name: Update cards and date
         env:
           GITHUB_USER: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node scripts/update-readme.mjs
+        run: node scripts/update-profile.mjs
 
       - name: Commit changes
         run: |
-          if git diff --quiet; then
+          git add README.md assets/cards
+          if git diff --cached --quiet; then
             echo "Nothing to commit"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
           git commit -m "chore: update profile README"
           git push

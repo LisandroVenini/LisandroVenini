@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 188" width="880" height="188" role="img" aria-label="Sistema para retail. Para un local de indumentaria: ventas y gestión de la tienda, con facturación electrónica (ARCA) preparada.">
+  <defs>
+    <clipPath id="c2-card"><rect width="880" height="188" rx="12"/></clipPath>
+    <clipPath id="c2-panel"><rect width="250" height="188"/></clipPath>
+    <linearGradient id="c2-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f1b2b"/><stop offset="0.65" stop-color="#35546b"/><stop offset="1" stop-color="#e9c9a4"/>
+    </linearGradient>
+    <linearGradient id="c2-rock" gradientUnits="userSpaceOnUse" x1="0" y1="64" x2="0" y2="126">
+      <stop offset="0" stop-color="#d9805a"/><stop offset="0.4" stop-color="#8c7080"/><stop offset="1" stop-color="#3f566a"/>
+    </linearGradient>
+    <linearGradient id="c2-lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9b494"/><stop offset="1" stop-color="#162f3b"/>
+    </linearGradient>
+    <linearGradient id="c2-fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <mask id="c2-mask" maskUnits="userSpaceOnUse" x="0" y="126" width="250" height="62"><rect x="0" y="126" width="250" height="62" fill="url(#c2-fade)"/></mask>
+    <radialGradient id="c2-glow" cx="138" cy="116" r="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd9a8" stop-opacity="0.85"/><stop offset="1" stop-color="#ffd9a8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#c2-card)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <rect width="880" height="188" fill="#0f1c28"/>
+    <g clip-path="url(#c2-panel)">
+      <rect width="250" height="126" fill="url(#c2-sky)"/>
+      <rect width="250" height="126" fill="url(#c2-glow)"/>
+      <path d="M0 126 L0 120.0 L2 120.0 L4 120.0 L6 120.0 L8 119.7 L10 117.2 L12 114.7 L14 112.3 L16 109.8 L18 107.4 L20 104.9 L22 102.5 L24 100.0 L26 97.6 L28 95.1 L30 92.7 L32 90.2 L34 87.8 L36 85.3 L38 82.9 L40 83.1 L42 85.5 L44 88.0 L46 90.4 L48 92.9 L50 95.3 L52 97.8 L54 100.3 L56 102.7 L58 105.2 L60 107.6 L62 110.1 L64 110.2 L66 107.6 L68 105.0 L70 102.4 L72 99.7 L74 97.1 L76 94.5 L78 91.9 L80 89.3 L82 86.7 L84 84.0 L86 81.4 L88 78.8 L90 80.5 L92 83.1 L94 85.7 L96 88.3 L98 90.9 L100 89.7 L102 87.6 L104 85.6 L106 83.5 L108 81.5 L110 79.5 L112 77.4 L114 75.4 L116 76.2 L118 78.3 L120 80.3 L122 82.4 L124 84.4 L126 86.5 L128 88.5 L130 90.6 L132 92.6 L134 94.7 L136 96.7 L138 98.8 L140 100.8 L142 102.9 L144 104.9 L146 106.9 L148 104.6 L150 101.4 L152 98.3 L154 95.2 L156 92.0 L158 88.9 L160 85.8 L162 82.6 L164 79.5 L166 76.4 L168 73.2 L170 70.1 L172 71.8 L174 75.0 L176 78.1 L178 81.2 L180 84.4 L182 87.5 L184 90.6 L186 93.8 L188 96.9 L190 100.0 L192 103.2 L194 106.3 L196 109.4 L198 110.1 L200 106.9 L202 103.8 L204 100.7 L206 97.5 L208 96.8 L210 99.9 L212 103.0 L214 106.2 L216 109.3 L218 112.4 L220 115.5 L222 118.7 L224 120.0 L226 120.0 L228 120.0 L230 120.0 L232 120.0 L234 120.0 L236 120.0 L238 120.0 L240 120.0 L242 120.0 L244 120.0 L246 120.0 L248 120.0 L250 120.0 L250 126 Z" fill="url(#c2-rock)"/>
+      <path d="M-2.7 126 L4 107.4 L10.7 126 Z M4.8 126 L13 103.3 L21.2 126 Z M13.8 126 L19 111.6 L24.2 126 Z M22.6 126 L27 113.9 L31.4 126 Z M28.9 126 L36 106.3 L43.1 126 Z M40.1 126 L44 115.3 L47.9 126 Z M44.3 126 L49 113.0 L53.7 126 Z M50.6 126 L57 108.3 L63.4 126 Z M55.0 126 L62 106.7 L69.0 126 Z M67.6 126 L72 113.9 L76.4 126 Z M78.6 126 L82 116.6 L85.4 126 Z M81.9 126 L90 103.5 L98.1 126 Z M94.3 126 L98 115.7 L101.7 126 Z M103.5 126 L108 113.4 L112.5 126 Z M111.4 126 L117 110.5 L122.6 126 Z M122.7 126 L126 116.9 L129.3 126 Z M125.1 126 L132 106.8 L138.9 126 Z M131.0 126 L137 109.2 L143.0 126 Z M136.2 126 L143 107.0 L149.8 126 Z M141.8 126 L150 103.2 L158.2 126 Z M155.4 126 L159 116.1 L162.6 126 Z M159.1 126 L167 104.0 L174.9 126 Z M172.9 126 L177 114.5 L181.1 126 Z M174.6 126 L182 105.4 L189.4 126 Z M182.8 126 L191 103.3 L199.2 126 Z M197.6 126 L201 116.5 L204.4 126 Z M204.1 126 L208 115.2 L211.9 126 Z M210.9 126 L216 111.8 L221.1 126 Z M218.6 126 L222 116.4 L225.4 126 Z M223.2 126 L228 112.6 L232.8 126 Z M234.6 126 L238 116.7 L241.4 126 Z M238.5 126 L243 113.6 L247.5 126 Z " fill="#12262e"/>
+      <rect y="126" width="250" height="62" fill="url(#c2-lake)"/>
+      <g mask="url(#c2-mask)" opacity="0.5"><g transform="translate(0 252) scale(1 -1)"><path d="M0 126 L0 120.0 L2 120.0 L4 120.0 L6 120.0 L8 119.7 L10 117.2 L12 114.7 L14 112.3 L16 109.8 L18 107.4 L20 104.9 L22 102.5 L24 100.0 L26 97.6 L28 95.1 L30 92.7 L32 90.2 L34 87.8 L36 85.3 L38 82.9 L40 83.1 L42 85.5 L44 88.0 L46 90.4 L48 92.9 L50 95.3 L52 97.8 L54 100.3 L56 102.7 L58 105.2 L60 107.6 L62 110.1 L64 110.2 L66 107.6 L68 105.0 L70 102.4 L72 99.7 L74 97.1 L76 94.5 L78 91.9 L80 89.3 L82 86.7 L84 84.0 L86 81.4 L88 78.8 L90 80.5 L92 83.1 L94 85.7 L96 88.3 L98 90.9 L100 89.7 L102 87.6 L104 85.6 L106 83.5 L108 81.5 L110 79.5 L112 77.4 L114 75.4 L116 76.2 L118 78.3 L120 80.3 L122 82.4 L124 84.4 L126 86.5 L128 88.5 L130 90.6 L132 92.6 L134 94.7 L136 96.7 L138 98.8 L140 100.8 L142 102.9 L144 104.9 L146 106.9 L148 104.6 L150 101.4 L152 98.3 L154 95.2 L156 92.0 L158 88.9 L160 85.8 L162 82.6 L164 79.5 L166 76.4 L168 73.2 L170 70.1 L172 71.8 L174 75.0 L176 78.1 L178 81.2 L180 84.4 L182 87.5 L184 90.6 L186 93.8 L188 96.9 L190 100.0 L192 103.2 L194 106.3 L196 109.4 L198 110.1 L200 106.9 L202 103.8 L204 100.7 L206 97.5 L208 96.8 L210 99.9 L212 103.0 L214 106.2 L216 109.3 L218 112.4 L220 115.5 L222 118.7 L224 120.0 L226 120.0 L228 120.0 L230 120.0 L232 120.0 L234 120.0 L236 120.0 L238 120.0 L240 120.0 L242 120.0 L244 120.0 L246 120.0 L248 120.0 L250 120.0 L250 126 Z" fill="url(#c2-rock)"/></g></g>
+      <rect y="126" width="250" height="1" fill="#ffe9cc" opacity="0.5"/>
+    </g>
+    <rect x="250" width="1" height="188" fill="#ffffff" opacity="0.06"/>
+
+    <text x="278" y="38" fill="#f0c28a" font-size="10.5" letter-spacing="2">GESTIÓN DE VENTAS Y TIENDA · A MEDIDA</text>
+    <text x="856" y="38" text-anchor="end" fill="#8fa4b5" font-size="11.5">Repositorio privado</text>
+    <text x="278" y="70" fill="#f6f1e8" font-family="ui-serif, Georgia, 'Times New Roman', serif" font-size="27">Sistema para retail</text>
+    <text x="278" y="96" fill="#c9d1d9" font-size="13.5">Para un local de indumentaria: ventas y gestión de la tienda, con</text>
+    <text x="278" y="115" fill="#c9d1d9" font-size="13.5">facturación electrónica (ARCA) preparada.</text>
+    <rect x="278" y="148" width="69" height="22" rx="11" fill="#1f3b45"/><text x="312.5" y="163" text-anchor="middle" fill="#a9d3db" font-size="11.5">Laravel</text><rect x="355" y="148" width="41" height="22" rx="11" fill="#1f3b45"/><text x="375.5" y="163" text-anchor="middle" fill="#a9d3db" font-size="11.5">Vue</text><rect x="404" y="148" width="90" height="22" rx="11" fill="#1f3b45"/><text x="449" y="163" text-anchor="middle" fill="#a9d3db" font-size="11.5">PostgreSQL</text><rect x="502" y="148" width="55" height="22" rx="11" fill="#1f3b45"/><text x="529.5" y="163" text-anchor="middle" fill="#a9d3db" font-size="11.5">Redis</text><rect x="565" y="148" width="62" height="22" rx="11" fill="#1f3b45"/><text x="596" y="163" text-anchor="middle" fill="#a9d3db" font-size="11.5">Docker</text>
+  </g>
+</svg>
