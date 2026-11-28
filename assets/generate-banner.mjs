@@ -179,7 +179,7 @@ const frameRight = trees({ seed: 73, hill: { seed: 37, base: 249, amp: 0, rough:
 const mid = path((x) => hillY(x, 23, 236, 9, 0.6));
 const near = path((x) => hillY(x, 37, 241, 11, 0.4));
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Lisandro Venini. Full-stack developer. Machine learning for decision support.">
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Lisandro Venini. Desarrollo full-stack y machine learning para decidir mejor.">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="${p.sky[0]}"/>
@@ -296,7 +296,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" wid
   ${grass}
 
   <text x="72" y="108" fill="${p.title}" font-family="ui-serif, Georgia, 'Times New Roman', serif" font-size="54" letter-spacing="1">Lisandro Venini</text>
-  <text x="74" y="146" fill="${p.accent}" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" letter-spacing="2.4">FULL-STACK DEVELOPER · MACHINE LEARNING FOR DECISION SUPPORT</text>
+  <text x="74" y="146" fill="${p.accent}" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" letter-spacing="2.4">DESARROLLO FULL-STACK · MACHINE LEARNING PARA DECIDIR</text>
   <text x="74" y="172" fill="${p.title}" opacity="0.6" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" letter-spacing="1.6">Posadas, Misiones · Argentina</text>
 </svg>
 `;

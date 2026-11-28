@@ -33,11 +33,11 @@ function renderRepos(repos) {
     .slice(0, MAX_REPOS)
     .map((r) => {
       const pushed = r.pushed_at.slice(0, 10);
-      const description = escapeCell(r.description) || "—";
+      const description = escapeCell(r.description) || "Sin descripción";
       return `| [**${r.name}**](${r.html_url}) | ${description} | ${r.language ?? "—"} | ⭐ ${r.stargazers_count} | ${pushed} |`;
     });
-  if (rows.length === 0) return "_No public repositories yet._";
-  return ["| Repository | Description | Language | Stars | Last push |", "| --- | --- | --- | --- | --- |", ...rows].join("\n");
+  if (rows.length === 0) return "_Todavía no hay repositorios públicos._";
+  return ["| Repositorio | Descripción | Lenguaje | Estrellas | Último push |", "| --- | --- | --- | --- | --- |", ...rows].join("\n");
 }
 
 function replaceBetween(content, name, body) {
