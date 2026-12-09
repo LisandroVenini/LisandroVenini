@@ -82,4 +82,4 @@ I'm now fully focused on learning **machine learning**, to build solutions that 
   <img src="assets/footer.svg" alt="Gracias por pasar. Armado a mano en Posadas, Misiones, con un mate de por medio." width="100%" />
 </p>
 
-<p align="center"><sub>Última actualización: <!--UPDATED:START-->2026-12-08<!--UPDATED:END--></sub></p>
+<p align="center"><sub>Última actualización: <!--UPDATED:START-->2026-12-09<!--UPDATED:END--></sub></p>
